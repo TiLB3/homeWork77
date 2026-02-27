@@ -1,5 +1,6 @@
 import crypto from "crypto";
 import {promises as fs} from 'fs';
+import {Message, MessageMutation} from "./types";
 
 const fileName = './db.json';
 
