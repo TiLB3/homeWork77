@@ -1,7 +1,10 @@
 import {configureStore} from "@reduxjs/toolkit";
+import {messageReducer} from "../features/messages/messageSlice.ts";
 
 export const store = configureStore({
-  reducer: {},
+  reducer: {
+    message: messageReducer,
+  },
 });
 
 export type RootState = ReturnType<typeof store.getState>;

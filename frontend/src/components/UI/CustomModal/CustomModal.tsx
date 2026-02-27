@@ -1,8 +1,7 @@
 import {Box, Modal} from "@mui/material";
 import type {PropsWithChildren} from "react";
-import {useAppSelector} from "../../../app/store/hooks.ts";
-import {getStateModal} from "../../../app/features/cartSlice.ts";
-
+import {useAppSelector} from "../../../app/hooks.ts";
+import {getStateModal} from "../../../features/messages/messageSlice.ts";
 interface Props extends PropsWithChildren {
   toggleModal: () => void;
 }
