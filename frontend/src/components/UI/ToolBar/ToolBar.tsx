@@ -1,6 +1,9 @@
 import {AppBar, Box, Container, Toolbar, Typography} from "@mui/material";
+import {useAppDispatch} from "../../../app/hooks.ts";
+import {toggleModal} from "../../../features/messages/messageSlice.ts";
 
 const ToolBar = () => {
+  const dispatch = useAppDispatch();
 
   return (
     <Box sx={{flexGrow: 1, marginBottom: 3}}>
@@ -21,7 +24,6 @@ const ToolBar = () => {
             >
               Hotel Book
             </Typography>
-
               <Box sx={{marginLeft: 'auto'}}>
                 <Typography
                   variant="h6"
@@ -33,6 +35,7 @@ const ToolBar = () => {
                     '&:hover': {color: '#afafaf'}
 
                   }}
+                  onClick={() => dispatch(toggleModal())}
                 >
                   Leave feedback</Typography>
               </Box>
