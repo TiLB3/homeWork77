@@ -12,7 +12,7 @@ import {useState} from "react";
 import Spinner from "../UI/Spinner/Spinner.tsx";
 import {useAppDispatch, useAppSelector} from "../../app/hooks.ts";
 import {
-  createMessage,
+  createMessage, fetchMessages,
   getCreateMessagesLoading, toggleModal
 } from "../../features/messages/messageSlice.ts";
 import {toast} from "react-toastify";
@@ -45,6 +45,8 @@ const MessageForm = () => {
       message: "",
       image: null,
     });
+
+    await dispatch(fetchMessages());
     dispatch(toggleModal());
   };
 
